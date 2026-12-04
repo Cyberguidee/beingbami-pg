@@ -52,14 +52,11 @@
         </header>
 
         <div class="article-body">
-          <p>I built NOMO because I wanted a calmer way to plan. Most tools felt either too narrow or too busy. I wanted to zoom out and see my year, but also zoom in on a single day, add tasks, and write a quick note.</p>
-
-          <h2>Why I built it</h2>
-          <p>The problem I kept running into was context. A normal to-do list tells you what to do now, but it doesn’t always show how the day fits into the bigger picture. I wanted a planner that made time feel visible, so planning a day didn’t feel disconnected from the rest of the year.</p>
+          <h2>The moment</h2>
+          <p>Most planners felt either too narrow or too busy. I wanted to zoom out and see my year, then zoom in on a single day, add tasks, and write a quick note.</p>
 
           <h2>What it does</h2>
-          <p>NOMO gives you a year view, daily tasks, and space for notes. You can open any day, see what needs doing, and keep a short reflection. It’s built to be private and simple, so the tool stays out of the way.</p>
-          <p>It also has a companion Android app with proper sync, so you can keep planning across devices instead of being stuck on one screen.</p>
+          <p>NOMO gives you a year view, daily tasks, and space for notes. Open any day, see what needs doing, and keep a short reflection. An Android app syncs with it, so you can plan on any device.</p>
 
           <div class="inline-gallery">
             <figure>
@@ -77,8 +74,15 @@
             <figcaption>Another view from the app.</figcaption>
           </figure>
 
-          <h2>Tradeoffs and limits</h2>
-          <p>The main tradeoff is simplicity versus feature creep. It’s tempting to add everything into a planner, but the point of NOMO is to stay clear and usable. The challenge is adding useful features without turning it into another noisy productivity app.</p>
+          <h2>Why it’s private</h2>
+          <p>Your data is encrypted on your device with AES-256-GCM. The key comes from a 12-word recovery phrase and never leaves your device. The server only stores encrypted data it cannot read. NOMO works offline, and sync needs an account.</p>
+
+          <h2>The hard part</h2>
+          <p>Sync keeps one encrypted entry per day. NOMO compares each entry’s content and last-updated time, uploads local changes, and downloads newer ones. Deleted items are kept as markers, so other devices remove them instead of bringing them back.</p>
+          <p>When two devices edit the same day, the latest save wins. That is simple, but it can overwrite an edit made on another device.</p>
+
+          <h2>Trade-offs and limits</h2>
+          <p>The main trade-off is keeping it simple versus adding too much. It’s tempting to add everything to a planner, but NOMO’s point is to stay clear and usable.</p>
         </div>
 
         <section class="article-next">
@@ -100,5 +104,6 @@
         <a href="https://x.com/beingbami" target="_blank" rel="noopener noreferrer">X</a>
       </div>
     </footer>
-    <script type="module" src="/src/main.js"></script>`n  </body>
+    <script type="module" src="/src/main.js"></script>
+  </body>
 </html>

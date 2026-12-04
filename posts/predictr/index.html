@@ -51,14 +51,11 @@
         </header>
 
         <div class="article-body">
-          <p>I built Predictr because the process around betting tickets was more scattered than it needed to be. I wanted a companion that could help me check predictions, build a ticket, and move quickly when I already had an idea of what I wanted to play.</p>
-
-          <h2>Why I built it</h2>
-          <p>The problem wasn’t just getting predictions. It was the gap between a prediction and a usable ticket. I wanted something that could reduce that friction: look at options, make decisions, build a ticket, and get to a booking code without turning the whole thing into a manual chore.</p>
+          <h2>The moment</h2>
+          <p>Getting a prediction was never the hard part. The slow part was turning it into a ticket that fits the odds I wanted.</p>
 
           <h2>What it does</h2>
-          <p>Predictr is a sports betting prediction companion. The Telegram bot can build a ticket to a target odds and return a booking code and share link. The wider Predictr system also includes a web dashboard, Android app, Chrome extension, and landing page.</p>
-          <p>The bot works against SportyBet’s live catalog and booking flow. That means it isn’t boxed into a narrow manual list; it can work with the markets available through SportyBet while still keeping the user in control of the final bet.</p>
+          <p>The Telegram bot is the product. Ask for a ticket at your target odds and risk level, and it sends back a SportyBet booking code and a share link. Around it are a web dashboard, an Android app, a Chrome extension, and a landing page.</p>
 
           <div class="inline-gallery">
             <figure>
@@ -71,13 +68,17 @@
             </figure>
           </div>
 
-          <h2>How it works</h2>
-          <p>On the bot side, you can ask for a ticket at a target odds. It searches live fixtures and markets, evaluates picks, builds the ticket, re-validates the legs, and returns a booking code. It’s assisted mode only: it doesn’t place bets, hold funds, or ask for your SportyBet login.</p>
-          <p>On the product side, the ML service generates predictions and ticket artifacts, the dashboard shows tickets and settled results, and the mobile/extension surfaces make the system easier to use in different contexts.</p>
+          <h2>How it picks</h2>
+          <p>The bot reads live SportyBet fixtures, markets, and odds, and turns each price into a fair probability by removing the bookmaker’s margin. A small adjustment comes from each team’s last five matches and head-to-head record, taken from SofaScore.</p>
+          <p>Then it searches for the best combination: one pick per match, a limit on picks per league, and the highest chance that every pick wins while the ticket stays inside your odds range. Before it gives you a code, it checks the live odds again.</p>
+          <p>It only assists. It never places bets, holds money, or asks for your SportyBet login.</p>
 
-          <h2>Tradeoffs and limits</h2>
-          <p>The main tradeoff is speed and convenience versus certainty. Predictions are helpful, but they are not guarantees. The product is designed to help with decisions and ticket building, not to pretend betting is risk-free.</p>
-          <p>There’s also a split between the prediction engine and the bot flow: they solve related problems, but they aren’t the same system doing the same job. That’s part of why Predictr has multiple surfaces instead of one single app screen.</p>
+          <h2>Tracking results</h2>
+          <p>The bot settles every pick as won, lost, void, or unsettled, and adds up each ticket. Between 4 July and 28 August 2026 it settled 750 picks.</p>
+
+          <h2>Trade-offs and limits</h2>
+          <p>The main trade-off is speed and convenience versus certainty. Predictions help, but they are not guarantees. Predictr is built to help with decisions and ticket building, not to pretend betting is risk-free.</p>
+          <p>Predictr began with a separate prediction model. The bot no longer depends on it and prices picks from SportyBet’s own odds.</p>
 
           <h2>Try it</h2>
           <div class="download-list">
@@ -115,5 +116,6 @@
         <a href="https://x.com/beingbami" target="_blank" rel="noopener noreferrer">X</a>
       </div>
     </footer>
-    <script type="module" src="/src/main.js"></script>`n  </body>
+    <script type="module" src="/src/main.js"></script>
+  </body>
 </html>

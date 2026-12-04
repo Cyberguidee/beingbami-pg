@@ -51,14 +51,11 @@
         </header>
 
         <div class="article-body">
-          <p>My PC had no webcam, and I needed one for a video assessment. I had my Android phone and my Windows PC, so I built C-Zero to connect them and use the phone as a webcam.</p>
+          <h2>The moment</h2>
+          <p>I had a video assessment to take and my PC had no webcam. My phone had a good camera, so I built C-Zero to use it.</p>
 
-          <h2>Why I built it</h2>
-          <p>I needed a simple way to get on camera for the assessment. My PC had no webcam, but my phone did. C-Zero was the bridge: connect the phone to the PC over WiFi and use it as a camera in the apps I needed.</p>
-          <p>I didn’t want a cloud service, an account, or a complicated setup. I wanted to open an app on my phone, connect it to my PC, and have the phone show up as a camera.</p>
-
-          <h2>How it works</h2>
-          <p>C-Zero connects your Android phone and your Windows PC over the same WiFi network. The phone captures video, sends it to the Windows app, and the Windows app exposes it as a camera device called <strong>C-Zero Camera</strong>. Once it’s connected, you can select it in apps like Zoom, Chrome, or Teams.</p>
+          <h2>What I built</h2>
+          <p>C-Zero links an Android phone and a Windows PC over the same Wi-Fi network. The phone captures video and sends it to the Windows app, which shows it to your PC as a camera called <strong>C-Zero Camera</strong>. Pick it in Zoom, Chrome, or Teams like any other webcam.</p>
 
           <figure>
             <img src="/images/czero/setup-overview.png" alt="C-Zero pairing screen on Android and Windows" loading="lazy" decoding="async" />
@@ -67,7 +64,7 @@
 
           <ol>
             <li>Install the Android app on your phone and the Windows app on your PC.</li>
-            <li>Open both apps on the same WiFi network.</li>
+            <li>Open both apps on the same Wi-Fi network.</li>
             <li>Start the camera on your phone and connect it to the Windows app.</li>
             <li>Choose <strong>C-Zero Camera</strong> in the app you want to use.</li>
           </ol>
@@ -83,11 +80,14 @@
             </figure>
           </div>
 
-          <h2>What I learned building it</h2>
-          <p>The hard part wasn’t the idea. It was making the connection feel simple while handling the messy parts underneath: device pairing, streaming, and getting Windows to treat the phone like a normal camera. The product has to feel boring to use, even when the system behind it isn’t.</p>
+          <h2>A choice I made</h2>
+          <p>No cloud service and no account. Everything runs over your own Wi-Fi: open the app on the phone, connect it to the PC, and the phone shows up as a camera.</p>
 
-          <h2>Current state</h2>
-          <p>C-Zero is usable for the core job: turning the phone into a webcam on Windows. There’s still room to improve setup, reliability, and polish, but it already solves the problem I built it for.</p>
+          <h2>The hard part</h2>
+          <p>The idea was simple. Making it feel simple was not. Three things took the work: pairing the phone with the PC, streaming the video, and getting Windows to treat the phone as a normal camera. It has to feel effortless to use, even when what’s behind it isn’t.</p>
+
+          <h2>Where it is now</h2>
+          <p>C-Zero does the core job: it turns the phone into a webcam on Windows. Setup, reliability, and polish can still improve, but it already solves the problem I built it for.</p>
 
           <h2>Downloads</h2>
           <div class="download-list">
@@ -121,5 +121,6 @@
         <a href="https://x.com/beingbami" target="_blank" rel="noopener noreferrer">X</a>
       </div>
     </footer>
-    <script type="module" src="/src/main.js"></script>`n  </body>
+    <script type="module" src="/src/main.js"></script>
+  </body>
 </html>
